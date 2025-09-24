@@ -1,0 +1,5 @@
+{
+  "name": "一三AI试衣间",
+  "description": "一款智能换装工具，用户可以上传自己的照片和服装图片，利用先进的 AI 模型生成逼真的虚拟试穿效果图。",
+  "requestFramePermissions": []
+}
